@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.scoreboard {
+  /*background: linear-gradient(135deg, #0a1628 0%, #1a2840 100%);*/
+  background-color: #00041C;
+  padding: 60px 80px;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  height: 350px;
+  width:645px;
+}
+
+.teams {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+
+.team {
+  text-align: center;
+  /* /*margin-bottom: 50px; */
+}
+
+.team-name {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  
+  margin-bottom: 10px;
+}
+
+.score {
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 70px;
+  font-weight: bold;
+  padding: 30px 10px;
+  border-radius: 8px;
+  min-width: 150px;
+  font-family: "Courier New", monospace;
+  margin-bottom: 15px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.btn {
+    background-color: transparent;
+    color: #ffffff;
+    border: 3px  rgba(255, 255, 255, 0.4);
+    padding: 8px 10px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Courier New', monospace;
+    border-style: dotted;
+}
+
+.init {
+       {
+            background-color: #7b2d9e;
+            color: #ffffff;
+            border: none;
+            padding: 15px 40px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(123, 45, 158, 0.4);
+        }
+
+        .btn-reset:hover {
+            background-color: #922dbe;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(123, 45, 158, 0.6);
+        }
+
+        .btn-reset:active {
+            transform: translateY(0);
+        }
